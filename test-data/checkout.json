@@ -1,0 +1,8 @@
+{
+  "customerInfo": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "postalCode": "12345"
+  },
+  "productToAdd": "Sauce Labs Backpack"
+}

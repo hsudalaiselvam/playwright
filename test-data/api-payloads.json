@@ -1,0 +1,13 @@
+{
+  "registerClient": {
+    "clientName": "Playwright Automation Client",
+    "clientEmail": "playwright.test@example.com"
+  },
+  "createOrder": {
+    "bookId": 1,
+    "customerName": "Playwright Test Customer"
+  },
+  "updateOrder": {
+    "customerName": "Updated Playwright Customer"
+  }
+}

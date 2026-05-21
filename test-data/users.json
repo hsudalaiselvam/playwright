@@ -1,0 +1,27 @@
+{
+  "validUser": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "description": "Standard user with full access"
+  },
+  "lockedOutUser": {
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "description": "User account that is locked"
+  },
+  "problemUser": {
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "description": "User with known UI issues"
+  },
+  "invalidUser": {
+    "username": "invalid_user",
+    "password": "wrong_password",
+    "description": "Non-existent credentials"
+  },
+  "emptyCredentials": {
+    "username": "",
+    "password": "",
+    "description": "Missing username and password"
+  }
+}

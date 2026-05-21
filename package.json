@@ -1,0 +1,39 @@
+{
+  "name": "playwright-automation-framework",
+  "version": "1.0.0",
+  "description": "Enterprise Playwright TypeScript framework for UI and API automation",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:headed": "cross-env HEADLESS=false playwright test",
+    "test:debug": "playwright test --debug",
+    "report": "allure generate ./allure-results --clean -o ./reports/allure-report && allure open ./reports/allure-report",
+    "report:generate": "allure generate ./allure-results --clean -o ./reports/allure-report",
+    "lint": "tsc --noEmit",
+    "postinstall": "echo Run: npx playwright install chromium firefox"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "pom",
+    "allure",
+    "enterprise"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.0",
+    "allure-playwright": "^3.2.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.5.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
